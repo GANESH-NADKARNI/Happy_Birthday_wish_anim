@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Birthday Animation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div class="particles-container" id="particles"></div>
+    
+    <!-- Floating Balloons -->
+    <div class="balloons-container">
+        <div class="balloon balloon-1"></div>
+        <div class="balloon balloon-2"></div>
+        <div class="balloon balloon-3"></div>
+        <div class="balloon balloon-4"></div>
+        <div class="balloon balloon-5"></div>
+        <div class="balloon balloon-6"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="birthday-scene">
+        <!-- Animated Title -->
+        <div class="title-container">
+            <h1 class="birthday-title">
+                <span class="title-word" data-word="HAPPY">HAPPY</span>
+                <span class="title-word" data-word="BIRTHDAY">BIRTHDAY</span>
+            </h1>
+            <div class="subtitle">Make a wish and blow the candles!</div>
+        </div>
+
+        <!-- Cake Container -->
+        <div class="cake-stage">
+            <div class="cake-platform">
+                <!-- Cake Layers -->
+                <div class="cake">
+                    <div class="cake-layer layer-bottom">
+                        <div class="layer-decoration decoration-1"></div>
+                        <div class="layer-decoration decoration-2"></div>
+                        <div class="layer-decoration decoration-3"></div>
+                    </div>
+                    <div class="cake-layer layer-middle">
+                        <div class="layer-decoration decoration-4"></div>
+                        <div class="layer-decoration decoration-5"></div>
+                    </div>
+                    <div class="cake-layer layer-top">
+                        <div class="layer-decoration decoration-6"></div>
+                    </div>
+                    
+                    <!-- Candles -->
+                    <div class="candles-container">
+                        <div class="candle candle-1">
+                            <div class="candle-stick"></div>
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                        </div>
+                        <div class="candle candle-2">
+                            <div class="candle-stick"></div>
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                        </div>
+                        <div class="candle candle-3">
+                            <div class="candle-stick"></div>
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                        </div>
+                        <div class="candle candle-4">
+                            <div class="candle-stick"></div>
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                        </div>
+                        <div class="candle candle-5">
+                            <div class="candle-stick"></div>
+                            <div class="flame"></div>
+                            <div class="wick"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cake Shadow -->
+                <div class="cake-shadow"></div>
+            </div>
+        </div>
+
+        <!-- Interactive Elements -->
+        <div class="interactive-area">
+            <button class="blow-button" id="blowButton">🎂 Blow Candles</button>
+            <button class="celebrate-button" id="celebrateButton">🎉 Celebrate!</button>
+        </div>
+    </div>
+
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confetti"></div>
+    
+    <!-- Fireworks Container -->
+    <div class="fireworks-container" id="fireworks"></div>
+
+    <!-- Audio Elements -->
+    <audio id="birthdayMusic" loop>
+        <source src="birthday-song.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="blowSound">
+        <source src="blow-sound.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="celebrateSound">
+        <source src="celebrate-sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-cake">
+            <div class="loading-layer"></div>
+            <div class="loading-layer"></div>
+            <div class="loading-layer"></div>
+        </div>
+        <div class="loading-text">Preparing your birthday surprise...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
